@@ -1,0 +1,166 @@
+.b{
+    border: 0px solid black;
+   height: 300px;
+   width: 630px;
+   background-color: rgb(145, 10, 10);
+   overflow: auto;
+  display: flex;
+  border-bottom: none;
+  margin-left: 350px;
+  margin-top: 60px;
+}
+
+.c{
+    border: 0px solid black;
+    height: 280px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 10px;
+
+    background-color: gold;
+    
+}
+.c img{
+    
+    margin: 0px;
+    width: 300px;
+}
+.c h5{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+.c p{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+
+
+.d{
+    border: 0px solid black;
+    height: 280px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: white;
+    background-color: gold;
+}
+.d img{
+    
+    margin: 0px;
+    width: 300px;
+}
+.d h5{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+.d p{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.e{
+    border: 0px solid black;
+    height: 160px;
+    width: 145px;
+    margin-top: 0px;
+    margin-left: 10px;
+    background-color: white;
+    background-color: gold;
+}
+.e img{
+  
+    margin: 0px;
+    width: 145px;
+}
+.e h5{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+.e p{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.f{
+    border: 0px solid black;
+    height: 160px;
+    width: 145px;
+    margin-top: 0px;
+    margin-left: 10px;
+    background-color: white;
+    background-color: gold;
+}
+.f img{
+    
+    margin: 0px;
+    width: 145px;
+}
+.f h5{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+.f p{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.g{
+    border: 0px solid black;
+    height: 150px;
+    width: 300px;
+    margin-top: 0px;
+    margin-left: 10px;
+    background-color: white;
+    background-color: gold;
+}
+.g img{
+    border-radius: 5px;
+    margin: 5px;
+    width: 290px;
+}
+.g h5{
+    margin-top: 15px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+.g p{
+    margin-top: 15px;
+    margin-left: 5px;
+}
+.h{
+    border: 0px solid black;
+    height: 160px;
+    width: 630px;
+    background-color: rgb(156, 16, 16);
+    overflow: auto;
+    display: flex; 
+    border-top: none; 
+    margin-left: 350px;
+}
+h5{
+
+
+min-height: auto;
+min-width: auto;
+
+
+}
+span{
+
+
+min-height: auto;
+min-width: auto;
+
+
+}
+div{
+
+
+
+min-height: auto;
+min-width: auto;
+
+
+}
